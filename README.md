@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nexxzex/nexxzex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Nexxzex 👋
 
-Here are some ideas to get you started:
+### NexModz · Coffee lover ☕ · App builder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Instagram](https://img.shields.io/badge/Instagram-nexx.codes-C22563?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nexx.codes)
+
+</div>
+
+## 🚀 Featured project
+
+### [ExpenseNex](https://github.com/nexxzex/ExpenseNex)
+A friendly expense tracker with savings goals, an owe tracker and three themes.
+
+[*⬇️ Download APK*](https://github.com/nexxzex/ExpenseNex/releases/tag/APK) · ⭐ Stars are appreciated!
+
+## 🛠️ Tools
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
